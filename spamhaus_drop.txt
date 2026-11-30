@@ -1333,7 +1333,6 @@
 31.56.52.0/23 ; SBL699585
 31.57.184.0/24 ; SBL694577
 31.57.185.0/24 ; SBL700870
-31.57.37.0/24 ; SBL701221
 31.59.163.0/24 ; SBL701038
 31.76.32.0/24 ; SBL698391
 36.0.128.0/17 ; SBL677404
@@ -1726,7 +1725,7 @@
 96.31.94.0/24 ; SBL679448
 98.98.195.0/24 ; SBL656003
 ; EOF
-; Expires: Mon, 30 Nov 2026 06:26:44 GMT
-; Last-Modified: Sat, 28 Nov 2026 12:09:09 GMT
+; Expires: Mon, 30 Nov 2026 11:56:44 GMT
+; Last-Modified: Mon, 30 Nov 2026 10:53:53 GMT
 ; Spamhaus DROP List 2026/11/30 - (c) 2026 The Spamhaus Project SLU
 ; https://www.spamhaus.org/drop/drop.txt
