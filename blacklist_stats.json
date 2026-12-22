@@ -1,31 +1,31 @@
 {
   "active": {
-    "ip_count": 159123,
-    "last_updated": "2026-12-22T05:56:08.737518"
+    "ip_count": 161714,
+    "last_updated": "2026-12-22T13:22:45.385126"
   },
   "firehol": {
-    "ip_count": 4618,
-    "last_updated": "2026-12-22T05:56:08.737518"
+    "ip_count": 4622,
+    "last_updated": "2026-12-22T13:22:45.385126"
   },
   "firehol_level2": {
-    "ip_count": 19638,
-    "last_updated": "2026-12-22T05:56:08.737518"
+    "ip_count": 21326,
+    "last_updated": "2026-12-22T13:22:45.385126"
   },
   "spamhaus_drop": {
-    "ip_count": 1771,
-    "last_updated": "2026-12-22T05:56:08.737518"
+    "ip_count": 1775,
+    "last_updated": "2026-12-22T13:22:45.385126"
   },
   "urlhaus": {
     "ip_count": 0,
     "last_updated": null
   },
   "torproject": {
-    "ip_count": 1351,
-    "last_updated": "2026-12-22T05:56:08.737518"
+    "ip_count": 1352,
+    "last_updated": "2026-12-22T13:22:45.385126"
   },
   "blocklist_apache": {
-    "ip_count": 13933,
-    "last_updated": "2026-12-22T05:56:08.737518"
+    "ip_count": 13639,
+    "last_updated": "2026-12-22T13:22:45.385126"
   },
   "threatfox_csv": {
     "ip_count": 0,
