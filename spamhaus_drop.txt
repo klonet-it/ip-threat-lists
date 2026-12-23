@@ -1768,7 +1768,7 @@
 96.31.94.0/24 ; SBL679448
 98.98.195.0/24 ; SBL656003
 ; EOF
-; Expires: Tue, 22 Dec 2026 16:26:44 GMT
+; Expires: Wed, 23 Dec 2026 13:26:44 GMT
 ; Last-Modified: Tue, 22 Dec 2026 15:10:44 GMT
-; Spamhaus DROP List 2026/12/22 - (c) 2026 The Spamhaus Project SLU
+; Spamhaus DROP List 2026/12/23 - (c) 2026 The Spamhaus Project SLU
 ; https://www.spamhaus.org/drop/drop.txt
